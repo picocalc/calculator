@@ -8,7 +8,6 @@
   },
   "scripts": {
     "build": "astro build",
-    "deploy": "wrangler deploy",
     "dev": "astro dev",
     "format": "biome check --fix",
     "lint": "biome check",
@@ -38,7 +37,6 @@
     "@gameroman/config": "0.3.0",
     "@tailwindcss/vite": "4.3.5",
     "@vite-pwa/astro": "2.0.2",
-    "typescript": "7.0.2",
-    "wrangler": "4.158.0"
+    "typescript": "7.0.2"
   }
 }
