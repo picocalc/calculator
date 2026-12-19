@@ -2,8 +2,7 @@
   "extends": "astro/tsconfigs/strictest",
   "compilerOptions": {
     "jsxImportSource": "solid-js",
-    "jsx": "preserve",
-    "types": ["bun"]
+    "jsx": "preserve"
   },
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist"]
