@@ -37,6 +37,6 @@
     "@gameroman/config": "0.3.0",
     "@tailwindcss/vite": "4.3.5",
     "@vite-pwa/astro": "2.0.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
